@@ -11,3 +11,4 @@ gem "nokogiri" # for aws-sdk
 gem "sqlite3", platform: :ruby
 # gem "google-cloud-kms", platform: :ruby
 gem "sqlite3-ffi", platform: :jruby
+gem "json", "< 3"
