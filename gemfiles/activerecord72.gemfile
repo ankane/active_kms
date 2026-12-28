@@ -10,3 +10,4 @@ gem "aws-sdk-kms"
 gem "google-cloud-kms"
 gem "vault"
 gem "nokogiri" # for aws-sdk
+gem "json", "< 3"
